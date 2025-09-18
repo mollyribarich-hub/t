@@ -1,0 +1,10 @@
+CREATE TABLE summer_school_rentals (
+    property_id DECIMAL(10,0) NOT NULL,
+    office_num DECIMAL(10,0) DEFAULT NULL,
+    address VARCHAR(255) DEFAULT NULL,
+    sqr_ft DECIMAL(10,0) DEFAULT NULL,
+    floors DECIMAL(10,0) DEFAULT NULL,
+    weekly_rent DECIMAL(10,0) DEFAULT NULL,
+    owner_num VARCHAR(10) DEFAULT NULL,
+    PRIMARY KEY (property_id)
+);
